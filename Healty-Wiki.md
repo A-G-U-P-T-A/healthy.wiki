@@ -54,12 +54,21 @@ curl --location --request GET 'http://localhost:8080/markdone?name=testhabit22&d
 
 ```
 
-## curl --location --request GET 'http://127.0.0.1:8080/getuserhabit?userid=5face94d05d2634ff729415d'
+curl --location --request GET 'http://127.0.0.1:8080/getuserhabit?userid=5face94d05d2634ff729415d'
 
 ```
 
-### Database
+## Database
 
 ```
 MongoDB
+
+```
+
+## Collection Name
+
+```
+user // contains the details of username and password
+habit // contains the details of the habits of every user being created 
+
 ```
