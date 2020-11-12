@@ -4,7 +4,7 @@
 
 ### Postman APIS
 
-##Create user
+## Create user
 
 ```curl --location --request POST 'http://127.0.0.1:8080/createuser' \
 --header 'Content-Type: application/json' \
@@ -15,7 +15,7 @@
 
 ```
 
-##Login user
+## Login user
 
 ```curl --location --request POST 'http://127.0.0.1:8080/loginuser' \
 --header 'Content-Type: application/json' \
@@ -26,7 +26,7 @@
 
 ```
 
-##Create Habit
+## Create Habit
 
 ```
 curl --location --request POST 'http://127.0.0.1:8080/createhabit' \
@@ -42,15 +42,19 @@ curl --location --request POST 'http://127.0.0.1:8080/createhabit' \
 
 ```
 
-##Mark activity as done
+## Mark activity as done
 
-```curl --location --request GET 'http://localhost:8080/markdone?name=testhabit22&date=2021-03-08'
+```
+
+curl --location --request GET 'http://localhost:8080/markdone?name=testhabit22&date=2021-03-08'
 
 ```
 
 Get All the activity based on user id
 
-```curl --location --request GET 'http://127.0.0.1:8080/getuserhabit?userid=5face94d05d2634ff729415d'
+```
+
+## curl --location --request GET 'http://127.0.0.1:8080/getuserhabit?userid=5face94d05d2634ff729415d'
 
 ```
 
