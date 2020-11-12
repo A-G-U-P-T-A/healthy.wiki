@@ -1,8 +1,8 @@
-### Running Link
+## Running Link
 
 [Heroku Link](https://healthy-main-qmadvtmipkdvvsz6k.herokuapp.com)
 
-### Postman APIS
+## Postman APIS
 
 ## Create user
 
@@ -50,7 +50,7 @@ curl --location --request GET 'http://localhost:8080/markdone?name=testhabit22&d
 
 ```
 
-Get All the activity based on user id
+## Get All the activity based on user id
 
 ```
 
