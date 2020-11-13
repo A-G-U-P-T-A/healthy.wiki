@@ -70,5 +70,21 @@ MongoDB
 ```
 user // contains the details of username and password
 habit // contains the details of the habits of every user being created 
+```
 
+## Web Pages
+
+```
+index.html // can perform login and signup
+user.html // displays user's total stars collected along with win streaks left. Displays the name of the created habit along with the dates of recursion.
+```
+
+## Project Structure (Packages)
+
+```
+Constants // contains all the constants to be required by the application
+Controller // Contains all the controllers defined in the application to perform all the crud operations
+Objects // Contains all the objects defined within the project structure
+Services // Services folder contains all the independent and dependent services defined and required by the application
+Validation // Used to perform validations on the user input to the controllers
 ```
